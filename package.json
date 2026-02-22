@@ -1,0 +1,12 @@
+{
+  "name": "payments-api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node -c index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
